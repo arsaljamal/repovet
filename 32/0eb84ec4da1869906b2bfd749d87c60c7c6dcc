@@ -1,0 +1,24 @@
+README.md
+  s_6208c722798bf1::t_b7651336a31066 1-33,35-61
+  s_6208c722798bf1::t_5205d267bc1d76 34
+LICENSE
+  s_6208c722798bf1::t_b7651336a31066 1-21
+.gitignore
+  s_6208c722798bf1::t_3db39d0d574ea0 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "320eb84ec4da1869906b2bfd749d87c60c7c6dcc",
+  "prompts": {},
+  "sessions": {
+    "s_6208c722798bf1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "8d29aa3a-3311-4db4-ae6c-98b4ce891645",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Arsal Jamal <arsaljamal2348@gmail.com>"
+    }
+  }
+}
